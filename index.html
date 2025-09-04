@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Game</title>
+ <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <h1>Guess the Number Game</h1>
+
+  <!-- Start Button -->
+  <button id="startBtn">Start Game</button>
+
+  <!-- Game Area -->
+  <div id="gameArea">
+    <p>1 se 10 tak number guess karo:</p>
+    <input type="number" id="userInput" min="1" max="10">
+    <button id="submitBtn">Submit</button>
+    <div id="result"></div>
+
+    <!-- Restart & End Buttons -->
+    <div id="controls" style="margin-top: 20px;">
+      <button id="restartBtn">Restart Game</button>
+      <button id="endBtn">End Game</button>
+    </div>
+  </div>
+
+   <script src="script.js"></script>
+
+</body>
+</html>
